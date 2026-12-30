@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b10">
+<title>JUKEBOX HEROS | Golden Oldies Party Night</title>
+<style>
+:root{--bg:#080b10;--panel:#111923;--panel2:#17232d;--turq:#20e0d0;--orange:#ff641f;--red:#f13b45;--white:#f7f8fa;--muted:#b8c4cc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+header{position:sticky;top:0;z-index:10;background:#080b10ed;border-bottom:1px solid #24333c;backdrop-filter:blur(10px)}
+.nav{max-width:1100px;margin:auto;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-weight:1000;letter-spacing:2px;color:var(--turq);font-size:clamp(1.25rem,4vw,2rem);text-shadow:0 0 18px #20e0d055}
+nav{display:flex;gap:7px;flex-wrap:wrap}nav button,.tabbar button{background:#17232d;color:white;border:1px solid #30424c;border-radius:999px;padding:9px 13px;font-weight:700;cursor:pointer}
+nav button.active,.tabbar button.active{background:var(--turq);color:#071014;border-color:var(--turq)}
+main{max-width:1100px;margin:auto;padding:22px 16px 100px}.page{display:none}.page.active{display:block}
+.hero{min-height:380px;border:1px solid #2a414b;border-radius:24px;overflow:hidden;display:flex;align-items:end;padding:clamp(22px,5vw,48px);background:radial-gradient(ellipse at 50% 85%,#123c43 0%,#101b25 42%,#080b10 100%)}
+.hero h1{font-size:clamp(2.2rem,8vw,5rem);line-height:.98;margin:0 0 12px;font-weight:1000;letter-spacing:1px}.tag{color:var(--turq);font-size:clamp(1rem,3vw,1.35rem);font-weight:800}
+h2{font-size:clamp(1.5rem,5vw,2.2rem);color:var(--turq);margin:28px 0 12px}
+p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{background:var(--panel);border:1px solid #293a44;border-radius:18px;padding:18px}.photo{height:190px;border-radius:13px;background-size:cover;background-position:center;margin-bottom:12px;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;background:linear-gradient(135deg,#102f38,#17232d);border:1px dashed #20e0d0}.photo-placeholder span{color:#20e0d0;font-weight:900;letter-spacing:1px}
+.btn{display:inline-block;border:0;border-radius:12px;padding:13px 17px;font-weight:900;text-decoration:none;cursor:pointer;margin:5px 6px 5px 0;color:#071014;background:var(--turq)}
+.btn.orange{background:var(--orange);color:white}.btn.blue{background:#2188ed;color:white}.btn.red{background:var(--red);color:white}
+input,select,textarea{width:100%;padding:13px;border-radius:10px;border:1px solid #40515b;background:#091118;color:white;margin:6px 0 13px;font:inherit}
+label{font-weight:700;color:#e9f0f3}form{max-width:650px}.notice{padding:13px;border-radius:12px;background:#102b2b;border:1px solid var(--turq);margin:12px 0}.small{font-size:.9rem}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:14px;border:1px solid #31434b}
+footer{border-top:1px solid #25353e;padding:24px 16px;text-align:center;color:var(--muted)}
+.tabbar{position:fixed;bottom:0;left:0;right:0;z-index:20;background:#080b10f5;border-top:1px solid #263840;display:flex;justify-content:space-around;padding:9px 5px calc(9px + env(safe-area-inset-bottom));gap:5px}
+.tabbar button{flex:1;padding:10px 4px;font-size:.82rem}
+a{color:var(--turq)}.hidden{display:none!important}
+@media(min-width:760px){.tabbar{display:none}nav{display:flex}main{padding-bottom:40px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">JUKEBOX HEROS</div><nav id="topnav">
+<button data-page="home" class="active">Home</button><button data-page="interest">Interest</button><button data-page="join">Join</button><button data-page="photos">Photos</button><button data-page="music">Music</button>
+</nav></div></header>
+<main>
+<section id="home" class="page active">
+<div class="hero"><div><div class="tag">THE SOUTH COAST'S GOLDEN OLDIES PARTY NIGHT</div><h1>JUKEBOX<br>HEROS</h1><p style="color:white;font-size:1.1rem;font-weight:700">We invite you and your family to dance all night like you used to</p><button class="btn orange" onclick="showPage('join')">BOOK A TABLE</button><button class="btn" onclick="showPage('music')">JUKEBOX MUSIC</button></div></div>
+<h2>DANCE NIGHT VIBE</h2><div class="grid">
+<div class="card"><div class="photo photo-placeholder"><span>ADD APPROVED JUKEBOX HEROS PARTY PHOTO</span></div><b>Packed Dance Floor</b><p>Add a real, busy JUKEBOX HEROS dance-floor photo here.</p></div>
+<div class="card"><div class="photo photo-placeholder"><span>ADD APPROVED JUKEBOX HEROS PARTY PHOTO</span></div><b>Diner Tables & Milkshakes</b><p>Add a real photo of guests enjoying the diner tables here.</p></div>
+<div class="card"><div class="photo photo-placeholder"><span>ADD APPROVED JUKEBOX HEROS PARTY PHOTO</span></div><b>Slow Dance Magic</b><p>Add a real photo of couples enjoying a slow dance here.</p></div></div>
+<h2>ABOUT JUKEBOX HEROS</h2><div class="card"><p>Welcome to JUKEBOX HEROS! The South Coast's Golden Oldies party night, every second Saturday evening, twice a month, at Riverside Bowling Clubhouse, Uvongo, KwaZulu-Natal.</p><p>We play jukebox hits of the 50s, 60s and 70s. Elvis, ABBA, The Beatles, CCR, Dolly Parton and all the songs you know every word to.</p><p>Cash bar. Optional old diner-style dinner. Big dance floor. Good people.</p><p>First time? You will leave as family. Been before? Book your table early, we fill up fast.</p><button class="btn" onclick="showPage('join')">JOIN US</button><button class="btn" onclick="showPage('music')">Jukebox Music</button></div>
+<h2>LOCAL ADVERTISERS</h2><div class="card"><p>Promote your local South Coast business here! Approved &amp; paid adverts appear here for families, dancers, and locals.</p><button class="btn orange" onclick="showPage('advertise')">ADVERTISE YOUR BUSINESS — R120 PER MONTH (RECURRING MONTHLY)</button></div>
+<p><a class="btn blue" id="shareBtn" href="#">Share on Facebook &amp; WhatsApp</a></p>
+</section>
+<section id="interest" class="page"><h2>SHOW YOUR INTEREST</h2><p>Tell us what you'd like to hear about. We'll be in touch.</p>
+<form data-kind="interest"><label>Name</label><input name="name" required><label>Cell number</label><input name="cell" type="tel" required><label>Interested in what?</label><select name="interested_in" required><option value="">Choose one</option><option>Upcoming dance nights</option><option>Booking a table</option><option>Dinner information</option><option>Local advertising</option><option>Volunteering / helping</option><option>Other</option></select><button class="btn" type="submit">SEND INTEREST</button><div class="formmsg" aria-live="polite"></div></form></section>
+<section id="join" class="page"><h2>JOIN JUKEBOX HEROS</h2><p>Reserve your place and come dance with us!</p>
+<form data-kind="join"><label>Name</label><input name="name" required><label>Surname</label><input name="surname" required><label>Cell number</label><input name="cell" type="tel" required><label>Email</label><input name="email" type="email" required><label>How many people?</label><input name="people" type="number" min="1" max="30" required><label>Book a table?</label><select name="book_table" required><option value="">Please choose</option><option>Yes</option><option>No</option></select><button class="btn orange" type="submit">SEND BOOKING REQUEST</button><div class="formmsg" aria-live="polite"></div></form></section>
+<section id="advertise" class="page"><h2>ADVERTISE YOUR BUSINESS</h2><div class="notice"><b>R120 PER MONTH — recurring monthly advertising</b><br>Not a once-off fee. Submit your details and we'll contact you to arrange approval and monthly payment.</div>
+<form data-kind="advertiser"><label>Business name</label><input name="business_name" required><label>Contact person</label><input name="contact_person" required><label>Cell number</label><input name="cell" type="tel" required><label>Email</label><input name="email" type="email" required><input type="hidden" name="monthly_price" value="R120 per month (recurring monthly)"><button class="btn orange" type="submit">SEND ADVERTISING ENQUIRY</button><div class="formmsg" aria-live="polite"></div></form></section>
+<section id="photos" class="page"><h2>PHOTO GALLERY</h2><p>Upload genuine JUKEBOX HEROS event photos with permission from the people pictured. Use lively, full dance-floor and diner-table scenes.</p><form id="photoForm"><label>Post a party picture</label><input id="photoFile" type="file" accept="image/*" required><label>Caption</label><input id="photoCaption" maxlength="120" placeholder="Add a caption"><button class="btn" type="submit">POST PHOTO</button><div id="photoMsg" class="formmsg"></div></form><div id="gallery" class="grid gallery"></div></section>
+<section id="music" class="page"><h2>THE JUKEBOX</h2><p>Load music you own or have permission to share. This page can play uploaded audio files; don't upload copyrighted recordings unless you have the rights.</p><label>Select an audio file</label><input id="musicFile" type="file" accept="audio/*"><div id="musicPlayer"></div><div class="notice small">A public shared jukebox library needs tracks uploaded with appropriate permissions. This starter plays a selected file on the visitor's device; it does not publish your private music automatically.</div></section>
+<section id="contact" class="page"><h2>CONTACT US</h2><div class="card"><p>Benjamin: <a href="tel:0605539429">060 553 9429</a><br>Jonathan: <a href="tel:0628515241">062 851 5241</a><br>Email: <a href="mailto:infoatjukeboxhero@gmail.com">infoatjukeboxhero@gmail.com</a><br>Facebook: <a href="https://facebook.com/JukeBoxHerosSouthCoast" target="_blank" rel="noopener">facebook.com/JukeBoxHerosSouthCoast</a></p><a class="btn blue" href="https://wa.me/27605539429" target="_blank" rel="noopener">WhatsApp Benjamin</a></div></section>
+</main>
+<footer><p>JUKEBOX HEROS · Riverside Bowling Clubhouse, Uvongo, KwaZulu-Natal</p><button class="btn" onclick="showPage('contact')">CONTACT US</button></footer>
+<div class="tabbar"><button data-page="home" class="active">Home</button><button data-page="interest">Interest</button><button data-page="join">Join</button><button data-page="photos">Photos</button><button data-page="music">Music</button></div>
+<script>
+/* SETUP REQUIRED: paste your Supabase URL + anon key and EmailJS public key/template IDs below.
+   Do not put a Supabase service_role key in this public website. */
+// BRAND RULES: no yellow anywhere. Use black, turquoise, bright orange, red and white only.
+const CONFIG = {
+  supabaseUrl: "PASTE_SUPABASE_PROJECT_URL",
+  supabaseAnonKey: "PASTE_SUPABASE_ANON_KEY",
+  emailjsPublicKey: "PASTE_EMAILJS_PUBLIC_KEY",
+  emailjsServiceId: "PASTE_EMAILJS_SERVICE_ID",
+  emailjsTemplateId: "PASTE_EMAILJS_TEMPLATE_ID",
+  photoBucket: "party-photos"
+};
+const configured = () => CONFIG.supabaseUrl.startsWith("https://") && !CONFIG.supabaseAnonKey.startsWith("PASTE_");
+let sb = null;
+if(configured() && window.supabase) sb = window.supabase.createClient(CONFIG.supabaseUrl, CONFIG.supabaseAnonKey);
+function showPage(id){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('[data-page]').forEach(x=>x.classList.toggle('active',x.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='photos')loadPhotos();}
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+document.getElementById('shareBtn').addEventListener('click',async e=>{e.preventDefault();const url=location.href;if(navigator.share){try{await navigator.share({title:'JUKEBOX HEROS',text:'We invite you and your family to dance all night like you used to',url})}catch(_){}}else{window.open('https://wa.me/?text='+encodeURIComponent('JUKEBOX HEROS — '+url),'_blank')}});
+async function sendEmail(data){
+ if(!window.emailjs || CONFIG.emailjsPublicKey.startsWith('PASTE_')) throw new Error('Email notifications are not configured yet.');
+ await emailjs.send(CONFIG.emailjsServiceId,CONFIG.emailjsTemplateId,{to_email:'infoatjukeboxhero@gmail.com',form_type:data.form_type,submission_details:JSON.stringify(data,null,2)});
+}
+document.querySelectorAll('form[data-kind]').forEach(form=>form.addEventListener('submit',async e=>{
+ e.preventDefault();const msg=form.querySelector('.formmsg');const btn=form.querySelector('button[type=submit]');btn.disabled=true;msg.textContent='Sending…';
+ const data=Object.fromEntries(new FormData(form).entries());data.form_type=form.dataset.kind;data.submitted_at=new Date().toISOString();
+ try{
+   if(!sb) throw new Error('Database is not connected yet. Complete the free setup guide first.');
+   const {error}=await sb.from('submissions').insert([{form_type:data.form_type,data}]);if(error)throw error;
+   await sendEmail(data);
+   msg.textContent='Thank you! Your details have been received. We will be in touch.';msg.className='formmsg notice';form.reset();
+ }catch(err){msg.textContent='Sorry — your submission was not completed: '+(err.message||'Please try again or contact us by phone.');msg.className='formmsg notice';}
+ finally{btn.disabled=false;}
+}));
+async function loadPhotos(){
+ const g=document.getElementById('gallery');if(!sb){g.innerHTML='<p>Photo gallery will appear once the free database is connected.</p>';return;}
+ const {data,error}=await sb.storage.from(CONFIG.photoBucket).list('',{limit:60,sortBy:{column:'created_at',order:'desc'}});
+ if(error){g.textContent='Gallery is not available yet.';return;}
+ g.innerHTML='';for(const f of data){const {data:u}=sb.storage.from(CONFIG.photoBucket).getPublicUrl(f.name);const img=document.createElement('img');img.src=u.publicUrl;img.alt='JUKEBOX HEROS party photo';g.appendChild(img);}
+}
+document.getElementById('photoForm').addEventListener('submit',async e=>{
+ e.preventDefault();const msg=document.getElementById('photoMsg'),file=document.getElementById('photoFile').files[0];if(!sb){msg.textContent='Photo posting is not connected yet. Complete setup first.';return;}
+ if(!file)return;if(file.size>5*1024*1024){msg.textContent='Please choose an image under 5 MB.';return;}
+ const safe=Date.now()+'-'+file.name.replace(/[^a-zA-Z0-9._-]/g,'_');msg.textContent='Uploading…';
+ const {error}=await sb.storage.from(CONFIG.photoBucket).upload(safe,file,{upsert:false});
+ if(error){msg.textContent='Upload failed: '+error.message;return;}
+ msg.textContent='Photo posted. Thank you!';e.target.reset();loadPhotos();
+});
+document.getElementById('musicFile').addEventListener('change',e=>{const f=e.target.files[0],p=document.getElementById('musicPlayer');p.innerHTML='';if(f){const a=document.createElement('audio');a.controls=true;a.src=URL.createObjectURL(f);a.style.width='100%';p.appendChild(a);}});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+/* EmailJS init occurs after CONFIG is defined. */
+window.addEventListener('load',()=>{if(window.emailjs && !CONFIG.emailjsPublicKey.startsWith('PASTE_'))emailjs.init({publicKey:CONFIG.emailjsPublicKey});});
+</script>
+</body></html>
